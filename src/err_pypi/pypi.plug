@@ -1,0 +1,12 @@
+[Core]
+Name = Pypi
+Module = pypi
+
+[Documentation]
+Description = Query package metadata and download statistics from PyPI
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
